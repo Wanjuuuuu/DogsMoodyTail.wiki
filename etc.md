@@ -30,3 +30,16 @@ API Documents
 보여줄 수 있는 하드웨어
 - Display
 
+### Placing and Positioning assets
+AR object가 어느 위치에 딱 fixed되어 배치되어야 함
+> eg. 한 곳에 배치한 object, 카메라의 화각에서 벗어났다가 다시 돌아와도 동일한 위치에 배치되어 있는 채로 보여야 함.
+
+### Scale and the size of assets
+배치된 AR object가 AR device의 위치에 따라 보이는 크기와 차원이 바뀌어야 함
+> eg. object가 가까이서는 크게 보였다가 멀리서는 작게 보여야 함, 보는 방향에 따라 다른 부분이 입체감있게 더 부각되어 보여야 함.
+
+### Occlusion(교합)
+AR object를 다른 object를 가릴때 보이지 않아야 함, 다만 real world object가 AR object를 가릴 수는 없음.
+
+
+
