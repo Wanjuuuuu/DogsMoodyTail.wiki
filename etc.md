@@ -12,10 +12,10 @@ Google ARCore codelabs
 API Documents
 > https://developers.google.com/ar/reference/java/com/google/ar/core/package-summary
 
-## 강좌: Introduction to Augmented Reality and ARCore
+# 강좌: Introduction to Augmented Reality and ARCore
 > https://www.coursera.org/learn/ar
 
-### Hardware that makes mobile AR work
+## Hardware that makes mobile AR work
 움직임을 파악하는 하드웨어
 - Accelerometer(가속도 센서): 중력가속도가 3축에 작용되는 수치를 이용해 방향과 기울기를 파악, 하지만 움직이는 상태에서는 움직임에 의한 가속도도 함께 측정되어 정확한 기울기를 파악 불가.
 - Gyroscope(자이로 센서): 각속도(어느 순간의 회전이 일어나는 뱡향으로 이동하는 정도)가 3축에 작용되는 수치를 이용해 방향과 기울기를 파악, 하지만 정적인 상태에는 각속도가 0이기 때문에 움직임이 있을때만 파악 가능.
@@ -30,16 +30,35 @@ API Documents
 보여줄 수 있는 하드웨어
 - Display
 
+## AR의 Reality와 Immersion을 지키기 위해 필요한 요소
 ### Placing and Positioning assets
-AR object가 어느 위치에 딱 fixed되어 배치되어야 함
-> eg. 한 곳에 배치한 object, 카메라의 화각에서 벗어났다가 다시 돌아와도 동일한 위치에 배치되어 있는 채로 보여야 함.
+AR object가 어느 위치에 딱 fixed되어 배치되어야함
+> eg. 한 곳에 배치한 object, 카메라의 화각에서 벗어났다가 다시 돌아와도 동일한 위치에 배치되어 있는 채로 보여야함.
 
 ### Scale and the size of assets
-배치된 AR object가 AR device의 위치에 따라 보이는 크기와 차원이 바뀌어야 함
-> eg. object가 가까이서는 크게 보였다가 멀리서는 작게 보여야 함, 보는 방향에 따라 다른 부분이 입체감있게 더 부각되어 보여야 함.
+배치된 AR(Virtual) object가 AR device의 위치에 따라 보이는 크기와 차원이 바뀌어야함
+> eg. object가 가까이서는 크게 보였다가 멀리서는 작게 보여야 함, 보는 방향에 따라 다른 부분이 입체감있게 더 부각되어 보여야함.
 
 ### Occlusion(교합)
 AR object를 다른 object를 가릴때 보이지 않아야 함, 다만 real world object가 AR object를 가릴 수는 없음.
 
+### Lighting for Increased realism
+실제 환경의 변화에 따라 AR object에도 색상, 명암, 그리고 그림자가 반영되어야함.
+> eg. 불을 꺼서 주변 환경이 어두워졌을때 AR object의 색상과 명암이 변해야함, 움직였을때 그림자도 변해야함.
 
+### Solid argumented assets
 
+### Context awareness
+AR Hardware는 변화(움직임)에도 불구하고 빠르게 모든 물체를 트래킹하여 drop이 없도록 해야함. (가장 challenging)
+
+## Tracking
+컴퓨터 비전이 중요한 기술로 활용됨, visual information을 scan, recognize, segment, analyze하는 과정을 tracking이라 일컬음.
+
+### Outside-in Tracking
+외부 카메라/센서를 활용하여 AR device에 정보를 전달해주는 것.
+
+### Inside-out Tracking
+카메라/센서가 AR device에 내장된 것으로 스마트폰이 대표적.
+
+## Motion Tracking
+Simultaneous Localization and Mapping(SLAM)
