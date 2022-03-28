@@ -30,7 +30,7 @@ API Documents
 보여줄 수 있는 하드웨어
 - Display
 
-## AR의 Reality와 Immersion을 지키기 위해 필요한 요소
+## AR의 Reality와 Immersion을 위한 필수 요소
 ### Placing and Positioning assets
 AR object가 어느 위치에 딱 fixed되어 배치되어야함
 > eg. 한 곳에 배치한 object, 카메라의 화각에서 벗어났다가 다시 돌아와도 동일한 위치에 배치되어 있는 채로 보여야함.
