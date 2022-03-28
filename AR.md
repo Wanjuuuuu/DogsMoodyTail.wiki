@@ -40,7 +40,7 @@ AR object가 어느 위치에 딱 fixed되어 배치되어야함
 > eg. object가 가까이서는 크게 보였다가 멀리서는 작게 보여야 함, 보는 방향에 따라 다른 부분이 입체감있게 더 부각되어 보여야함.
 
 ### Occlusion(교합)
-AR object를 다른 object를 가릴때 보이지 않아야 함, 다만 real world object가 AR object를 가릴 수는 없음.
+AR object를 다른 object를 가릴때 보이지 않아야 함, 다만 지금으로서는 real world object가 AR object를 가릴 수는 없다는 제약이 존재.
 
 ### Lighting for Increased realism
 실제 환경의 변화에 따라 AR object에도 색상, 명암, 그리고 그림자가 반영되어야함.
@@ -85,4 +85,8 @@ Concurrent Odometry and Mapping(COM)
 - 다만 static하지 않고 움직이는 경우 challenging함
 
 ## Current Challenges of AR
-- Lack of UI Metaphors(User interaction이 
+- UI Metaphors(UI와의 인터랙션 방법을 사용자의 경험과 지식에 비겨서 표현하는 유추적 모형) 부족
+- AR의 기술적 제약: size(컴퓨팅 파워), power(에너지), heat(발열)
+- 3D 개발 장벽
+- Computer Vision의 한계
+- occlusion(실제 object가 AR object를 가리게 하는 것을 아직 ARCore가 하지 못함)과 shading의 제약
