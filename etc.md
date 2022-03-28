@@ -60,5 +60,29 @@ AR Hardware는 변화(움직임)에도 불구하고 빠르게 모든 물체를 �
 ### Inside-out Tracking
 카메라/센서가 AR device에 내장된 것으로 스마트폰이 대표적.
 
-## Motion Tracking
+## Fundamentals of ARCore
+AR device user의 움직임을 파악하여 AR object가 logical한 상태로 보여지도록 해야함.
+
+### Motion Tracking
+
 Simultaneous Localization and Mapping(SLAM)
+- 로봇이나 스마트폰 등이 자신의 물리적 위치, 방향, 기울기 등을 판단하는 기술
+> Camera, Depth sensor, Light sensor, Gyroscope, Accelerometer 등의 하드웨어를 이용하여 Data collection
+
+Concurrent Odometry and Mapping(COM)
+- Visual 내의 inertial(관성) object의 plane과 feature points를 탐지하여 device의 정확한 pose(position/orientation)을 파악해내는 과정
+> Visual data 내의 의자의 각도, 러그의 모서리와 같은 특징적인 feature를 잡아냄
+
+### Environmental understanding: Feature points와 Plane finding
+- Surface(면)의 점들을 클러스터링하여 Feature points를 먼저 잡아냄
+- Plane(Flat한 Surface)을 찾아내어 AR object을 위치할 수 있도록 함
+
+### Light estimation
+- light sensor나 pixel의 average한 incoming light를 계산하여 AR object의 색,, 등을 정할 수 있도록 함
+
+### Anchor
+- finding한 plane 기반으로 유저가 정한 AR object의 위치
+- 다만 static하지 않고 움직이는 경우 challenging함
+
+## Current Challenges of AR
+- Lack of UI Metaphors(User interaction이 
