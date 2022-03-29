@@ -101,6 +101,8 @@ How users can set up these?
 
 ## Tools to create 3D assets
 
+### Advanced 3D design tools
+Maya, Zbrush, Blender, and 3ds Max 
+
 ### Poly
 이미 만들어진 3D asset을 제공하는 google 레포지토리
-> Advanced 3D design tools like Maya, Zbrush, Blender, and 3ds Max 
