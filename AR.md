@@ -70,12 +70,12 @@ Simultaneous Localization and Mapping(SLAM)
 > Camera, Depth sensor, Light sensor, Gyroscope, Accelerometer 등의 하드웨어를 이용하여 Data collection
 
 Concurrent Odometry and Mapping(COM)
-- Visual 내의 inertial(관성) object의 plane과 feature points를 탐지하여 device의 정확한 pose(position/orientation)을 파악해내는 과정
+- Visual 내의 inertial(관성) object의 plane과 feature points를 탐지하여 object의 정확한 pose(position/orientation)을 파악해내는 과정
 > Visual data 내의 의자의 각도, 러그의 모서리와 같은 특징적인 feature를 잡아냄
 
 ### Environmental understanding: Feature points와 Plane finding
 - Surface(면)의 점들을 클러스터링하여 Feature points를 먼저 잡아냄
-- Plane(Flat한 Surface)을 찾아내어 AR object을 위치할 수 있도록 함
+- Plane(Flat한 Surface)을 찾아내어 AR object을 위치할 수 있도록 함 (현재로서 arcore는 plane이 moving하지 않는다고 가정)
 
 ### Light estimation
 - light sensor나 pixel의 average한 incoming light를 계산하여 AR object의 색,, 등을 정할 수 있도록 함
@@ -107,7 +107,7 @@ Maya, Zbrush, Blender, and 3ds Max
 ### Poly
 이미 만들어진 3D asset을 제공하는 google 레포지토리
 
-## Mobile AR with ARCore apps
+## Mechanics of ARCore
 - Surface detection and creating planes
 - Hit-testing(적중 테스트: 사용자 제어 커서가 화면에 그려진 주어진 그래픽 객체와 교차하는지 여부를 결정하는 프로세스) and pose
 - Placing anchor points
