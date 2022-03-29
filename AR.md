@@ -90,3 +90,17 @@ Concurrent Odometry and Mapping(COM)
 - 3D 개발 장벽
 - Computer Vision의 한계
 - occlusion(실제 object가 AR object를 가리게 하는 것을 아직 ARCore가 하지 못함)과 shading(unity에서는 지원됨)의 제약
+
+## Cloud Anchors for shared AR
+How users can set up these?
+1. Host a native anchor to the cloud.
+2. Create a Cloud Anchor (requires Cloud Anchor ID).
+3. Cloud Anchor ID shared.
+4. Resolve a Cloud Anchor with the ID.
+5. Cloud Anchor resolved.
+
+## Tools to create 3D assets
+
+### Poly
+이미 만들어진 3D asset을 제공하는 google 레포지토리
+> Advanced 3D design tools like Maya, Zbrush, Blender, and 3ds Max 
