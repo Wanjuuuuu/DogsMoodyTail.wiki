@@ -28,3 +28,6 @@ https://velog.io/@jodawooooon/Hadoop-Hadoop-Spark-Hive..-%EB%8F%84%EB%8C%80%EC%B
 Look-alike:
 
 https://deview.naver.com/data/deview/session/attach/6_Look-alike%20Modeling%20and%20Serving%20%EB%B9%84%EC%8A%B7%ED%95%9C%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%BE%EC%95%84%EC%A3%BC%EC%84%B8%EC%9A%94.pdf
+
+
+- phase3: 동시 접속 대화 음성 스트리밍 기능 구현 아돈노
