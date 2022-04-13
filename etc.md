@@ -31,3 +31,15 @@ https://deview.naver.com/data/deview/session/attach/6_Look-alike%20Modeling%20an
 
 
 - phase3: 동시 접속 대화 음성 스트리밍 기능 구현 아돈노
+
+
+https://velog.io/@codelog/react-native-%EC%97%90%EC%84%9C-unity-%EC%9E%84%EB%B2%A0%EB%94%A9%ED%95%98%EA%B8%B0
+
+react native?
+
+
+https://kukuta.tistory.com/251
+게임서버
+
+https://tech.kakao.com/2021/10/18/collaborative-filtering/
+추천시스템
