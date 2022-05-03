@@ -1,3 +1,21 @@
+텍스트 마이닝 기법
+
+# 단어 빈도 분석
+
+전체 문서 또는 문서별 단어 출현빈도
+
+불용어를 제거한 다음 분석할 수 있음
+
+
+# Cluster
+
+유사한 데이터를 서로 묶어주는 데이터 마이닝 기법으로, 비지도 방식(label이 없는 데이터를 특징을 잡아 label해줌).
+
+## Partitional Cluster
+데이터 집합을 몇 개의 배타적 그룹으로 분할
+
+## Hierarchical Cluster
+데이터 집합을 트리 형태의 군집으로 분할 (데이터를 하위그룹으로 위계화)
 # Topic modeling
 
 문서 집합에서 토픽이라는 추상적인 주제를 발견하기 위한 통계적 모델로, 텍스트 본문의 숨겨진 의미 구조를 발견하기 위해 사용하는 텍스트 마이닝 기법
@@ -52,15 +70,10 @@
 
 https://wikidocs.net/30707
 
+https://romanticq.github.io/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/text-mining-tech/#4-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%A7%88%EC%9D%B4%EB%8B%9D-%EA%B8%B0%EB%B2%95
+
 https://www.google.com/search?q=LDA&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj32O_hhsL3AhVwzzgGHXIcDHoQ_AUoAXoECAIQAw&biw=1392&bih=737&dpr=1#imgrc=aOmgYt9i1FTCvM
 
-
-# Cluster
-
-
-책의 토픽 클러스터링
-
-최상위 토픽 N개를 활용하여 책 클러스터링??
 
 
 
