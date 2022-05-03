@@ -4,8 +4,6 @@
 
 짧게, 문서의 집합에서 토픽을 찾아내는 프로세스
 
-> https://wikidocs.net/30707
-
 ## Bow 기반 TF-IDF
 단어의 빈도수를 이용한 수치화 방법 -> 단어의 의미(토픽) 고려 불가 
 
@@ -49,3 +47,20 @@
 > 어떤 문서의 각 단어 w는 자신은 잘못된 토픽에 할당되어져 있지만, 다른 단어들은 전부 올바른 토픽에 할당되어져 있는 상태라고 가정합니다. 이에 따라 단어 w는 아래의 두 가지 기준에 따라서 토픽이 재할당됩니다.
 > - p(topic t | document d) : 문서 d의 단어들 중 토픽 t에 해당하는 단어들의 비율
 > - p(word w | topic t) : 각 토픽들 t에서 해당 단어 w의 분포
+
+### 참고자료
+
+https://wikidocs.net/30707
+
+https://www.google.com/search?q=LDA&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj32O_hhsL3AhVwzzgGHXIcDHoQ_AUoAXoECAIQAw&biw=1392&bih=737&dpr=1#imgrc=aOmgYt9i1FTCvM
+
+
+# Cluster
+
+
+책의 토픽 클러스터링
+
+최상위 토픽 N개를 활용하여 책 클러스터링??
+
+
+
